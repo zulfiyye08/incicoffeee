@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="az">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Aura gözəllik studiyası — özünüzə ayırdığınız zaman."
+    />
+    <title>Aura — Beauty Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="promo">
+      İLK ZİYARƏTİNİZƏ <b>15% ENDİRİM</b>
+      <a href="#club">Aura Club-a qoşul ↗</a>
+    </div>
+    <header>
+      <a class="logo" href="#home"
+        ><i>a</i><span>AURA<small>BEAUTY STUDIO</small></span></a
+      ><button class="menu" aria-label="Menyunu aç">☰</button>
+      <nav>
+        <a href="#home" data-key="home">Ana səhifə</a
+        ><a href="#about" data-key="about">Haqqımızda</a
+        ><a href="#services" data-key="services">Xidmətlər</a
+        ><a href="#reviews" data-key="reviews">Rəylər</a
+        ><a href="#contact" data-key="contact">Əlaqə</a>
+      </nav>
+      <div class="actions">
+        <select id="lang" aria-label="Dil seçin">
+          <option value="az">AZ</option>
+          <option value="en">EN</option>
+          <option value="ru">RU</option></select
+        ><a class="btn dark" href="#booking">Rezervasiya et ↗</a>
+      </div>
+    </header>
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-copy">
+          <small class="eyebrow">BAKI · GÖZƏLLİK VƏ RAHATLIQ</small>
+          <h1>Özünüzə<br />ayırdığınız <em>zaman.</em></h1>
+          <p>
+            Kiçik bir fasilə, böyük bir dəyişiklik. Aura-da özünüzü yenidən kəşf
+            edin.
+          </p>
+          <a class="btn dark" href="#booking">İndi rezervasiya et ↗</a
+          ><a class="under" href="#services">Xidmətlərə bax ↓</a>
+          <div class="proof">
+            <b>4.9 / 5</b><span>200+ məmnun müştəri</span><b>5 il</b
+            ><span>gözəllik təcrübəsi</span>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img
+            src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1400&q=85"
+            alt="Aura gözəllik salonunun interyeri"
+          />
+          <div class="round">özünə<br /><b>yaxşı bax</b></div>
+          <label>BAĞIM. GÖZƏLLİK. SƏN.</label>
+        </div>
+      </section>
+      <div class="marquee">
+        SAÇ · DƏRİ · DİZAYN · RAHATLIQ · SAÇ · DƏRİ · DİZAYN · RAHATLIQ ·
+      </div>
+      <section id="about" class="about pad">
+        <small class="eyebrow">01 / HAQQIMIZDA</small>
+        <div>
+          <h2>
+            Gözəllik, <em>özünü yaxşı</em><br />hiss etdiyin yerdə başlayır.
+          </h2>
+          <p>
+            Aura — gündəlik ritmdən uzaqlaşıb özünüzə qayğı göstərə biləcəyiniz
+            rahat bir məkan. Təcrübəli ustalarımız, diqqətlə seçilmiş
+            məhsullarımız və hər detalda hiss olunan qayğımızla sizi gözləyirik.
+          </p>
+          <a class="under" href="#contact">Aura ilə tanış olun ↗</a>
+        </div>
+        <div class="stats">
+          <b>5+<small>il təcrübə</small></b
+          ><b>12<small>peşəkar usta</small></b
+          ><b>2k+<small>gözəl an</small></b>
+        </div>
+      </section>
+      <section id="services" class="services pad">
+        <div class="section-head">
+          <div>
+            <small class="eyebrow">02 / XİDMƏTLƏR VƏ QİYMƏTLƏR</small>
+            <h2>Özünüz üçün <em>seçin.</em></h2>
+          </div>
+          <a class="under" href="#booking">Bütün xidmətlər ↗</a>
+        </div>
+        <div class="cards">
+          <article>
+            <img
+              src="https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=800&q=80"
+              alt="Saç dizaynı"
+            />
+            <h3>Saç dizaynı</h3>
+            <p>Kəsim, fen və rəngləmə <b>25 ₼-dən</b></p>
+          </article>
+          <article>
+            <img
+              src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=800&q=80"
+              alt="Manikür"
+            />
+            <h3>Manikür</h3>
+            <p>Qulluq və zərif dizayn <b>20 ₼-dən</b></p>
+          </article>
+          <article>
+            <img
+              src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80"
+              alt="Üz baxımı"
+            />
+            <h3>Üz baxımı</h3>
+            <p>Təmizləmə və nəmləndirmə <b>35 ₼-dən</b></p>
+          </article>
+          <article>
+            <img
+              src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=800&q=80"
+              alt="Makiyaj"
+            />
+            <h3>Makiyaj</h3>
+            <p>Gündəlik və tədbir makiyajı <b>40 ₼-dən</b></p>
+          </article>
+        </div>
+      </section>
+      <section class="quote">
+        <span>“</span>
+        <blockquote>Gözəllik — özün olduğun anı sevməkdir.</blockquote>
+        <small>AURA BEAUTY STUDIO</small>
+      </section>
+      <section id="booking" class="booking pad">
+        <div>
+          <small class="eyebrow">03 / ONLAYN REZERVASİYA</small>
+          <h2>Özünüzə vaxt<br /><em>ayırın.</em></h2>
+          <p>
+            Xidmət, usta və sizə uyğun vaxtı seçin. Komandamız sorğunuzu
+            təsdiqləmək üçün sizinlə əlaqə saxlayacaq.
+          </p>
+        </div>
+        <form id="bookingForm">
+          <label
+            >Xidmət<select name="service" required>
+              <option value="">Xidmət seçin</option>
+              <option>Saç kəsimi və fen · 35 ₼</option>
+              <option>Saç rəngləmə · 75 ₼</option>
+              <option>Manikür · 30 ₼</option>
+              <option>Gel dırnaq · 55 ₼</option>
+              <option>Üz baxımı · 50 ₼</option>
+              <option>Makiyaj · 60 ₼</option>
+            </select></label
+          ><label
+            >Usta<select name="master" required>
+              <option value="">Usta seçin</option>
+              <option>Leyla Məmmədova · Saç ustası</option>
+              <option>Nigar Əliyeva · Dırnaq ustası</option>
+              <option>Aysel Rzayeva · Kosmetoloq</option>
+              <option>Usta fərq etməz</option>
+            </select></label
+          >
+          <div class="row">
+            <label
+              >Tarix<input id="date" type="date" name="date" required /></label
+            ><label
+              >Saat<select name="time" required>
+                <option value="">Saat seçin</option>
+                <option>10:00</option>
+                <option>11:30</option>
+                <option>13:00</option>
+                <option>14:30</option>
+                <option>16:00</option>
+                <option>17:30</option>
+              </select></label
+            >
+          </div>
+          <div class="row">
+            <label
+              >Adınız<input
+                name="name"
+                required
+                minlength="2"
+                placeholder="Ad və soyad"
+                autocomplete="name" /></label
+            ><label
+              >Telefon<input
+                name="phone"
+                required
+                type="tel"
+                placeholder="+994 50 000 00 00"
+                autocomplete="tel"
+            /></label>
+          </div>
+          <button class="btn dark" type="submit">
+            Rezervasiya sorğusu göndər ↗</button
+          ><small id="message" role="status"></small>
+        </form>
+      </section>
+      <section id="club" class="club pad">
+        <div>
+          <small class="eyebrow">04 / AURA CLUB</small>
+          <h2>Qayğınız<br /><em>mükafatlandırılır.</em></h2>
+          <p>
+            Hər ziyarətdə xallar qazanın, növbəti gözəllik anınızda endirimdən
+            yararlanın.
+          </p>
+          <a class="btn light" href="#booking">Aura Club-a qoşul ↗</a>
+        </div>
+        <div class="club-card">
+          <div>AURA CLUB <i>a</i></div>
+          <small>SİZİN GÖZƏLLİK KARTINIZ</small
+          ><strong>Hər 5-ci ziyarətə <em>15%</em></strong
+          ><span>YAXŞI HİSS ET. PARLA. ✳</span>
+        </div>
+      </section>
+      <section id="reviews" class="reviews pad">
+        <div class="section-head">
+          <div>
+            <small class="eyebrow">05 / MÜŞTƏRİLƏRİMİZ</small>
+            <h2>Söz sizdədir.</h2>
+          </div>
+          <div>
+            <button id="prev" aria-label="Əvvəlki rəy">←</button
+            ><button id="next" aria-label="Növbəti rəy">→</button>
+          </div>
+        </div>
+        <div class="review-body">
+          <div class="rating">
+            4.9<span>/5</span><small>★★★★★<br />MÜŞTƏRİ RƏYLƏRİ</small>
+          </div>
+          <div>
+            <div class="stars">★★★★★</div>
+            <blockquote id="reviewText">
+              “Aura mənim üçün artıq sadəcə salon deyil — özümə ayırdığım ən xoş
+              saatdır. Hər dəfə eyni diqqət və gözəl nəticə.”
+            </blockquote>
+            <b id="reviewName">Sevinc Quliyeva</b
+            ><small id="reviewService">Saç dizaynı · daimi müştəri</small>
+          </div>
+        </div>
+      </section>
+      <section class="cta">
+        <div>
+          <small>BU GÜN ÖZÜNÜZƏ YAXŞI BAXIN</small>
+          <h2>Gözəl hiss etmək üçün<br /><em>səbəb gözləməyin.</em></h2>
+        </div>
+        <a class="btn light" href="#booking">Görüş təyin et ↗</a>
+      </section>
+    </main>
+    <footer id="contact">
+      <div>
+        <a class="logo" href="#home"
+          ><i>a</i><span>AURA<small>BEAUTY STUDIO</small></span></a
+        >
+        <p>Özünüzə ayırdığınız zaman<br />ən gözəl investisiyadır.</p>
+      </div>
+      <div>
+        <b>KEÇİDLƏR</b><a href="#about">Haqqımızda</a
+        ><a href="#services">Xidmətlər və qiymətlər</a
+        ><a href="#booking">Rezervasiya</a><a href="#reviews">Rəylər</a>
+      </div>
+      <div>
+        <b>BİZİ TAPIN</b><a href="tel:+994501234567">+994 50 123 45 67</a
+        ><a href="mailto:hello@aurabeauty.az">hello@aurabeauty.az</a
+        ><span>Bakı, Nizami küç. 58</span><span>Hər gün · 10:00–20:00</span>
+      </div>
+      <div>
+        <b>BİZİ İZLƏYİN</b><a href="#contact">Instagram ↗</a
+        ><a href="#contact">TikTok ↗</a><a href="admin.html">Admin paneli ↗</a>
+      </div>
+      <small class="copyright"
+        >© 2025 AURA BEAUTY STUDIO
+        <span>Gözəllik, özünü yaxşı hiss etdiyin yerdə başlayır.</span
+        ><a href="#home">YUXARI ↑</a></small
+      >
+    </footer>
+    <div id="toast" role="status"></div>
+  </body>
+</html>

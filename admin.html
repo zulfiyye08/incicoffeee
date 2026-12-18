@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="az">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Aura — Admin paneli</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="admin.css" />
+    <script src="admin.js" defer></script>
+  </head>
+  <body class="admin">
+    <aside>
+      <a class="logo" href="index.html"
+        ><i>a</i><span>AURA<small>ADMIN STUDIO</small></span></a
+      >
+      <div class="admin-user">
+        ◉　<strong>Aura Admin</strong><small>Salon rəhbəri</small>
+      </div>
+      <small class="nav-title">İDARƏETMƏ</small>
+      <nav class="side-nav">
+        <button class="active" data-view="overview">⌂　Ümumi baxış</button
+        ><button data-view="bookings">
+          ▦　Rezervasiyalar <b id="count">0</b></button
+        ><button data-view="services">✳　Xidmətlər</button
+        ><button data-view="reviews">☆　Rəylər</button
+        ><button data-view="club">◇　Aura Club</button>
+      </nav>
+      <a class="site-link" href="index.html">↗　Sayta keç</a>
+    </aside>
+    <main>
+      <header>
+        <div>
+          <small class="eyebrow">AURA / İDARƏETMƏ</small>
+          <h1 id="title">Ümumi baxış</h1>
+        </div>
+        <span>○　Aura Admin</span>
+      </header>
+      <section id="view-overview" class="view">
+        <div class="welcome">
+          <small>17 DEKABR · ÇƏRŞƏNBƏ</small>
+          <h2>Salam, Aura komandası ✳</h2>
+          <p>Bu gün sizi yeni gözəl görüşlər gözləyir.</p>
+        </div>
+        <div class="stats">
+          <article>
+            <small>BU GÜNÜN REZERVASİYALARI</small><b id="today">0</b
+            ><span>Aktiv sorğular</span>
+          </article>
+          <article>
+            <small>GÖZLƏYƏN TƏSDİQLƏR</small><b id="pending">0</b
+            ><span>Komandanın diqqətini gözləyir</span>
+          </article>
+          <article>
+            <small>MÜŞTƏRİ QİYMƏTLƏNDİRMƏSİ</small><b>4.9 <i>/ 5</i></b
+            ><span>★★★★★　(128 rəy)</span>
+          </article>
+          <article>
+            <small>AURA CLUB ÜZVLƏRİ</small><b>248</b
+            ><span>Bu ay +18 yeni üzv</span>
+          </article>
+        </div>
+        <div class="dash">
+          <article class="panel">
+            <div class="panel-head">
+              <div>
+                <h2>Son rezervasiyalar</h2>
+                <small>Saytdan gələn ən son sorğular</small>
+              </div>
+              <button data-goto="bookings">Hamısına bax ↗</button>
+            </div>
+            <div id="recent"></div>
+          </article>
+          <article class="panel">
+            <h2>Bu gün</h2>
+            <p>Salonun qısa xülasəsi</p>
+            <hr />
+            <p>◷　İş saatları<br /><small>　　 10:00–20:00</small></p>
+            <hr />
+            <p>✳　Komandada<br /><small>　　 4 usta növbədədir</small></p>
+            <hr />
+            <p>◇　Qonaqlar<br /><small id="guests">0 rezervasiya</small></p>
+          </article>
+        </div>
+      </section>
+      <section id="view-bookings" class="view hidden panel">
+        <div class="panel-head">
+          <div>
+            <h2>Rezervasiyalar</h2>
+            <small
+              >Sayt sorğularını nəzərdən keçirin və statusu yeniləyin.</small
+            >
+          </div>
+          <select id="filter">
+            <option value="all">Bütün statuslar</option>
+            <option>Yeni sorğu</option>
+            <option>Təsdiqləndi</option>
+            <option>Tamamlandı</option>
+          </select>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>MÜŞTƏRİ</th>
+                <th>XİDMƏT / USTA</th>
+                <th>GÜN / SAAT</th>
+                <th>STATUS</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+        <div id="empty" class="empty hidden">
+          ✳
+          <h3>Hələ rezervasiya yoxdur</h3>
+          <p>Saytdan göndərilən sorğular burada görünəcək.</p>
+        </div>
+      </section>
+      <section id="view-services" class="view hidden">
+        <div class="panel-head">
+          <div>
+            <h2>Xidmətlər və qiymətlər</h2>
+            <small>Saytda göstərilən xidmət siyahısı.</small>
+          </div>
+          <button id="add" class="btn dark">+ Xidmət əlavə et</button>
+        </div>
+        <div id="serviceCards" class="service-grid"></div>
+      </section>
+      <section id="view-reviews" class="view hidden panel">
+        <h2>Müştəri rəyləri</h2>
+        <small>Saytda nümayiş edilən rəylər · ★ 4.9/5</small>
+        <div id="reviewCards" class="reviews-grid"></div>
+      </section>
+      <section id="view-club" class="view hidden panel">
+        <h2>Aura Club</h2>
+        <small>Loyallıq kartı təklifi</small
+        ><label
+          >Mükafat seçimi<select id="reward">
+            <option>5-ci ziyarətə 15% endirim</option>
+            <option>6-cı ziyarətə 20% endirim</option>
+            <option>5-ci ziyarətə pulsuz xidmət</option>
+          </select></label
+        ><label
+          >Bir ziyarətə xal<input
+            id="points"
+            type="number"
+            value="1"
+            min="1" /></label
+        ><button id="save" class="btn dark">
+          Dəyişiklikləri yadda saxla ↗
+        </button>
+        <p id="saved"></p>
+      </section>
+      <footer>Demo idarəetmə · məlumatlar bu brauzerdə saxlanılır</footer>
+    </main>
+    <div id="modal" class="modal hidden">
+      <form id="newForm">
+        <button id="close" type="button">×</button>
+        <h2>Yeni xidmət</h2>
+        <label>Ad<input name="name" required /></label
+        ><label>Təsvir<input name="desc" required /></label
+        ><label
+          >Qiymət (₼)<input
+            name="price"
+            type="number"
+            min="1"
+            required /></label
+        ><button class="btn dark">Əlavə et ↗</button>
+      </form>
+    </div>
+  </body>
+</html>

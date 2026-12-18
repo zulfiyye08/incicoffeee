@@ -1,0 +1,440 @@
+.admin {
+  background: #f5f4f0;
+  min-height: 100vh;
+}
+.admin aside {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: 220px;
+  background: #292b25;
+  color: #f4f2e9;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+}
+.admin aside .logo {
+  padding: 0 8px 25px;
+}
+.admin-user {
+  border-block: 1px solid #ffffff24;
+  padding: 17px 8px;
+  font-size: 10px;
+}
+.admin-user small {
+  display: block;
+  color: #aaa;
+  margin: 4px 0 0 31px;
+  font-size: 8px;
+}
+.nav-title {
+  color: #919287;
+  font-size: 7px;
+  letter-spacing: 1.4px;
+  padding: 19px 9px 8px;
+}
+.side-nav {
+  display: grid;
+  gap: 4px;
+}
+.side-nav button {
+  height: 37px;
+  color: #d2d1c8;
+  background: transparent;
+  border: 0;
+  text-align: left;
+  padding: 0 10px;
+  font-size: 9px;
+  cursor: pointer;
+}
+.side-nav button.active,
+.side-nav button:hover {
+  background: #3b3e34;
+  color: white;
+}
+.side-nav b {
+  float: right;
+  background: #4b4e41;
+  padding: 2px 6px;
+}
+.site-link {
+  margin-top: auto;
+  padding: 14px;
+  color: #ddd;
+  font-size: 9px;
+  border-top: 1px solid #ffffff24;
+}
+.admin main {
+  margin-left: 220px;
+  padding: 34px 4%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.admin main > header {
+  position: static;
+  height: auto;
+  background: none;
+  padding: 0;
+  border: 0;
+  margin-bottom: 24px;
+}
+.admin main > header h1 {
+  font: 28px var(--serif);
+  margin: 5px 0;
+}
+.admin main > header > span {
+  font-size: 9px;
+  color: #65665c;
+}
+.welcome {
+  background: #e3e4d9;
+  padding: 20px 25px;
+  margin-bottom: 14px;
+}
+.welcome small {
+  font-size: 7px;
+  letter-spacing: 1px;
+  color: #737764;
+}
+.welcome h2 {
+  font: 23px var(--serif);
+  margin: 6px 0;
+}
+.welcome p,
+.panel > p {
+  font-size: 9px;
+  color: #777;
+  margin: 0;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.stats article,
+.panel {
+  background: #fff;
+  border: 1px solid #eae8e0;
+  padding: 15px;
+}
+.stats article small {
+  font-size: 6px;
+  letter-spacing: 0.5px;
+  display: block;
+  color: #85847a;
+}
+.stats article > b {
+  display: block;
+  font: 28px var(--serif);
+  margin: 6px 0;
+}
+.stats article > b i {
+  font: 12px var(--sans);
+  color: #999;
+}
+.stats article > span {
+  font-size: 7px;
+  color: #777;
+}
+.dash {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 13px;
+}
+.panel h2 {
+  font: 18px var(--serif);
+  margin: 0 0 3px;
+}
+.panel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.panel-head small,
+.panel > small {
+  font-size: 8px;
+  color: #888;
+}
+.panel-head button {
+  font-size: 8px;
+  border: 0;
+  border-bottom: 1px solid #bbb;
+  background: none;
+}
+.panel hr {
+  border: 0;
+  border-top: 1px solid #eee;
+  margin: 11px 0;
+}
+.item {
+  display: grid;
+  grid-template-columns: 28px 1fr 1.4fr 0.8fr;
+  gap: 6px;
+  align-items: center;
+  border-top: 1px solid #eee;
+  padding: 10px 0;
+  font-size: 8px;
+}
+.item > span:first-child {
+  height: 25px;
+  width: 25px;
+  border-radius: 50%;
+  background: #edecdf;
+  display: grid;
+  place-items: center;
+}
+.item small {
+  display: block;
+  color: #888;
+  font-size: 7px;
+}
+.status {
+  background: #f0f0e9;
+  padding: 4px 6px;
+}
+.hidden {
+  display: none !important;
+}
+.admin .view {
+  margin-bottom: 15px;
+}
+.admin .view.panel {
+  min-height: 280px;
+}
+.admin .panel-head select,
+.admin select {
+  font-size: 9px;
+  padding: 8px;
+  border: 1px solid #e2dfd6;
+  background: #fff;
+}
+.table-wrap {
+  overflow: auto;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 600px;
+  text-align: left;
+}
+th,
+td {
+  border-bottom: 1px solid #eee;
+  padding: 10px 7px;
+  font-size: 8px;
+}
+th {
+  font-size: 7px;
+  color: #888;
+}
+td small {
+  display: block;
+  color: #888;
+}
+.table-status {
+  padding: 5px !important;
+}
+.delete {
+  border: 0;
+  background: none;
+  color: #a65d50;
+  cursor: pointer;
+}
+.empty {
+  text-align: center;
+  padding: 35px;
+  font-size: 24px;
+  color: #858a6e;
+}
+.empty h3 {
+  font: 20px var(--serif);
+  color: #333;
+  margin: 3px;
+}
+.empty p {
+  font: 9px var(--sans);
+  color: #888;
+}
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+.service-grid article,
+.reviews-grid article {
+  background: white;
+  border: 1px solid #eae8e0;
+  padding: 16px;
+}
+.service-grid h3 {
+  font: 17px var(--serif);
+  margin: 5px 0;
+}
+.service-grid small,
+.reviews-grid small {
+  font-size: 8px;
+  color: #888;
+}
+.service-grid strong {
+  display: block;
+  font-size: 10px;
+  margin-top: 10px;
+}
+.service-grid button {
+  float: right;
+  color: #a55;
+  font-size: 8px;
+  border: 0;
+  background: none;
+}
+.reviews-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 16px;
+}
+.reviews-grid blockquote {
+  font: 13px/1.5 var(--serif);
+}
+.admin #view-club label,
+.modal label {
+  display: block;
+  font-size: 9px;
+  margin: 15px 0;
+}
+.admin #view-club label select,
+.admin #view-club label input {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  margin-top: 5px;
+}
+.admin #view-club > .btn {
+  margin-top: 10px;
+}
+.admin footer {
+  margin-top: auto;
+  background: none;
+  color: #999;
+  font-size: 7px;
+  padding: 20px 0 0;
+  display: block;
+}
+.modal {
+  position: fixed;
+  inset: 0;
+  background: #2229;
+  display: grid;
+  place-items: center;
+  padding: 15px;
+  z-index: 9;
+}
+.modal form {
+  background: #fbfaf7;
+  padding: 25px;
+  width: min(100%, 360px);
+  position: relative;
+}
+.modal h2 {
+  font: 24px var(--serif);
+}
+.modal label input {
+  display: block;
+  width: 100%;
+  height: 35px;
+  border: 1px solid #ddd;
+  margin-top: 5px;
+  padding: 8px;
+}
+.modal form > button:first-child {
+  position: absolute;
+  right: 12px;
+  top: 8px;
+  border: 0;
+  background: none;
+  font-size: 22px;
+}
+.modal form > .btn {
+  width: 100%;
+}
+@media (max-width: 900px) {
+  .admin aside {
+    width: 180px;
+  }
+  .admin main {
+    margin-left: 180px;
+    padding: 25px 3%;
+  }
+  .stats {
+    grid-template-columns: 1fr 1fr;
+  }
+  .dash {
+    grid-template-columns: 1fr;
+  }
+  .service-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 650px) {
+  .admin aside {
+    width: 56px;
+    padding: 14px 5px;
+  }
+  .admin aside .logo {
+    padding: 0 4px 20px;
+  }
+  .admin aside .logo span:last-child,
+  .admin-user,
+  .nav-title,
+  .site-link {
+    display: none;
+  }
+  .side-nav button {
+    font-size: 0;
+    text-align: center;
+    padding: 0;
+  }
+  .side-nav button:before {
+    content: attr(data-icon);
+  }
+  .admin main {
+    margin-left: 56px;
+    padding: 20px 10px;
+  }
+  .admin main > header h1 {
+    font-size: 23px;
+  }
+  .admin main > header > span {
+    display: none;
+  }
+  .stats {
+    gap: 6px;
+  }
+  .stats article {
+    padding: 10px;
+  }
+  .stats article small {
+    font-size: 6px;
+  }
+  .stats article > b {
+    font-size: 23px;
+  }
+  .service-grid,
+  .reviews-grid {
+    grid-template-columns: 1fr;
+  }
+  .item {
+    grid-template-columns: 25px 1fr 0.8fr;
+  }
+  .item > :nth-child(3) {
+    display: none;
+  }
+  .panel {
+    padding: 13px;
+  }
+  .welcome {
+    padding: 16px;
+  }
+}
